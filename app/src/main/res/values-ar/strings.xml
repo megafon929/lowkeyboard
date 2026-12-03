@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. تفعيل لوحة المفاتيح</string>
+    <string name="choose">2. اختيار لوحة المفاتيح</string>
+    <string name="cat_keyboard">لوحة المفاتيح</string>
+    <string name="cat_appearance">المظهر</string>
+    <string name="cat_input">الإدخال</string>
+    <string name="cat_other">أخرى</string>
+    <string name="langs">اللغات في دورة التبديل</string>
+    <string name="digits_sym">صف الأرقام في تخطيط الرموز فقط</string>
+    <string name="key_height">ارتفاع المفاتيح: %1$d dp</string>
+    <string name="sound">صوت النقر على المفاتيح</string>
+    <string name="sound_summary">صوت لوحة المفاتيح النظامي</string>
+    <string name="vibration">اهتزاز عند الضغط</string>
+    <string name="vibration_summary">الاستجابة اللمسية النظامية</string>
+    <string name="reset_langs">الافتراضي: الإنجليزية + لغة النظام</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">إرسال</string>
+    <string name="hide_icon">إخفاء أيقونة التطبيق من الشاشة الرئيسية</string>
+    <string name="hide_icon_hint">تبقى الإعدادات متاحة في النظام: الإعدادات ← اللغة والإدخال ← LowKeyboard.</string>
+</resources>

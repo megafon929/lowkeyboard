@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. فعال‌سازی صفحه‌کلید</string>
+    <string name="choose">2. انتخاب صفحه‌کلید</string>
+    <string name="cat_keyboard">صفحه‌کلید</string>
+    <string name="cat_appearance">ظاهر</string>
+    <string name="cat_input">ورودی</string>
+    <string name="cat_other">سایر</string>
+    <string name="langs">زبان‌ها در چرخه تغییر</string>
+    <string name="digits_sym">ردیف اعداد فقط در چیدمان نمادها</string>
+    <string name="key_height">ارتفاع کلیدها: %1$d dp</string>
+    <string name="sound">صدای کلیک کلید</string>
+    <string name="sound_summary">صدای صفحه‌کلید سیستم</string>
+    <string name="vibration">لرزش هنگام فشار دادن</string>
+    <string name="vibration_summary">بازخورد لمسی سیستم</string>
+    <string name="reset_langs">پیش‌فرض: انگلیسی + زبان سیستم</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">ارسال</string>
+    <string name="hide_icon">پنهان کردن نماد برنامه از صفحه اصلی</string>
+    <string name="hide_icon_hint">تنظیمات در سیستم در دسترس می‌ماند: تنظیمات ← زبان و ورودی ← LowKeyboard.</string>
+</resources>

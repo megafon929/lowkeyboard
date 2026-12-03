@@ -12,6 +12,8 @@
     <string name="key_height">Высота клавиш: %1$d dp</string>
     <string name="sound">Звук нажатий</string>
     <string name="sound_summary">Системный звук клавиатуры</string>
+    <string name="vibration">Вибрация при нажатии</string>
+    <string name="vibration_summary">Системный отклик клавиатуры</string>
     <string name="reset_langs">По умолчанию: английский + язык системы</string>
     <string name="subtype">English</string>
     <string name="enter_send">Отправить</string>

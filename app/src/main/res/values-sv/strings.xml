@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Aktivera tangentbordet</string>
+    <string name="choose">2. Välj tangentbord</string>
+    <string name="cat_keyboard">Tangentbord</string>
+    <string name="cat_appearance">Utseende</string>
+    <string name="cat_input">Inmatning</string>
+    <string name="cat_other">Övrigt</string>
+    <string name="langs">Språk i växlingscykeln</string>
+    <string name="digits_sym">Sifferrad endast i symboltangentbordet</string>
+    <string name="key_height">Tangenthöjd: %1$d dp</string>
+    <string name="sound">Knappljud</string>
+    <string name="sound_summary">Systemets tangentbordsljud</string>
+    <string name="vibration">Vibration vid tryck</string>
+    <string name="vibration_summary">Systemets haptiska återkoppling</string>
+    <string name="reset_langs">Standard: engelska + systemspråk</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Skicka</string>
+    <string name="hide_icon">Dölj appikonen på startskärmen</string>
+    <string name="hide_icon_hint">Inställningarna finns kvar i systemet: Inställningar → Språk och inmatning → LowKeyboard.</string>
+</resources>

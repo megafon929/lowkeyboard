@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Billentyűzet engedélyezése</string>
+    <string name="choose">2. Billentyűzet kiválasztása</string>
+    <string name="cat_keyboard">Billentyűzet</string>
+    <string name="cat_appearance">Megjelenés</string>
+    <string name="cat_input">Bevitel</string>
+    <string name="cat_other">Egyéb</string>
+    <string name="langs">Nyelvek a váltási ciklusban</string>
+    <string name="digits_sym">Számok sora csak a szimbólumkiosztásban</string>
+    <string name="key_height">Billentyűmagasság: %1$d dp</string>
+    <string name="sound">Billentyűkattanás</string>
+    <string name="sound_summary">Rendszer billentyűzethang</string>
+    <string name="vibration">Rezgés gombnyomáskor</string>
+    <string name="vibration_summary">Rendszer haptikus visszajelzés</string>
+    <string name="reset_langs">Alapértelmezett: angol + rendszernyelv</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Küldés</string>
+    <string name="hide_icon">Alkalmazásikon elrejtése a kezdőképernyőről</string>
+    <string name="hide_icon_hint">A beállítások továbbra is elérhetők a rendszerben: Beállítások → Nyelv és bevitel → LowKeyboard.</string>
+</resources>

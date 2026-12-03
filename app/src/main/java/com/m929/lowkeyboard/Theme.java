@@ -1,11 +1,14 @@
 package com.m929.lowkeyboard;
 
+import android.os.Build;
+
 /**
  * Цветовые схемы клавиатуры. Всё хранится в коде числами, без ресурсов и картинок,
  * поэтому темы почти не увеличивают размер APK.
  */
 final class Theme {
-    static final String[] NAMES = {"Holo", "Material Light", "Material Dark", "MIUI 5", "Flyme", "TouchWiz"};
+    static final String[] NAMES = {"Holo", "Material Light", "Material Dark", "MIUI 5", "Flyme", "TouchWiz",
+            "Material Light w/o key borders", "Material Dark w/o key borders"};
     static final int COUNT = NAMES.length;
 
     private static final Theme[] ALL = {
@@ -82,6 +85,30 @@ final class Theme {
                     0xFF747678,              // акцент
                     0xFF000000, 0xFF808080, 0xFF3A3A3A, // текст, подсказки, подпись на пробеле
                     0xFF000000, 0xFFFFFFFF), // текст на клавише действия, на акценте
+            // Material Light без кромок: Enter сливается с фоном, у пробела виден контур
+            new Theme(false, true, 7, 4, 4,
+                    0xFFECEFF1, 0xFFECEFF1,
+                    0xFFECEFF1, 0xFFECEFF1,
+                    0xFFECEFF1, 0xFFECEFF1,
+                    0xFFFFFFFF, 0xFFB0BEC5,
+                    0xFFECEFF1, 0xFFECEFF1,
+                    0xFFB0BEC5, 0xFFB0BEC5,
+                    0xFFFFFFFF,
+                    0xFF009688,
+                    0xFF212121, 0xFF78909C, 0xFF78909C,
+                    0xFF212121, 0xFFFFFFFF),
+            // Material Dark без кромок: Enter сливается с фоном, у пробела виден контур
+            new Theme(false, true, 7, 4, 4,
+                    0xFF263238, 0xFF263238,
+                    0xFF263238, 0xFF263238,
+                    0xFF263238, 0xFF263238,
+                    0xFF37474F, 0xFF1C2428,
+                    0xFF263238, 0xFF263238,
+                    0xFF546E7A, 0xFF546E7A,
+                    0xFF1C2428,
+                    0xFF009688,
+                    0xFFFFFFFF, 0xFF90A4AE, 0xFF90A4AE,
+                    0xFFFFFFFF, 0xFFFFFFFF),
     };
 
     final boolean bold;        // жирный шрифт подписей
@@ -116,6 +143,11 @@ final class Theme {
         subtle = c[i++];
         onAction = c[i++];
         onAccent = c[i++];
+    }
+
+    /** Тема по умолчанию: Material Light на Android 5.0+, Holo на более старых версиях. */
+    static int defaultIndex() {
+        return Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP ? 1 : 0;
     }
 
     static Theme get(int index) {

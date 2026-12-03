@@ -73,9 +73,13 @@ public class KbView extends View {
     private int enterKind;     // что нарисовать на клавише Enter
     private boolean digitsSymOnly; // цифровой ряд только на символьной раскладке
     private boolean sound = true;  // звук нажатий: системный клик, настраивается в приложении
+    private boolean vibration = true; // вибрация нажатий: системный отклик, настраивается в приложении
     private float rowH;
     private int symPage;       // страница символов (0 или 1) в компактном режиме
     private boolean rtl;       // письмо справа налево: ряды букв зеркалятся
+    private String sendLabel;  // кэш подписи Enter «Отправить»: ресурсы не читаем на каждом кадре
+    private String spaceLabel; // подпись языка на пробеле и её ширина (кэш из rebuild)
+    private float spaceLabelW;
 
     /** Пределы высоты клавиши в dp (те же значения использует экран настроек). */
     static final int MIN_KEY_H = 30, MAX_KEY_H = 60;
@@ -125,6 +129,7 @@ public class KbView extends View {
         line.setStrokeJoin(Paint.Join.ROUND);
         txt.setTextAlign(Paint.Align.CENTER);
         GlobeIcon.addTo(globePath, 0, 0, 1f);
+        sendLabel = ctx.getString(R.string.enter_send);
         refreshPrefs();
     }
 
@@ -137,7 +142,7 @@ public class KbView extends View {
             bgPaint.setShader(new LinearGradient(0, 0, 0, getHeight(), theme.bgTop, theme.bgBottom, Shader.TileMode.CLAMP));
         }
         requestLayout();
-        rebuild();
+        // rebuild() не нужен: applyTheme() вызывается только из refreshPrefs(), который перестраивает раскладку в конце
     }
 
     public void setListener(Listener l) {
@@ -150,7 +155,7 @@ public class KbView extends View {
     public void refreshPrefs() {
         mask = prefs.getInt("mask2", Layouts.defaultMask()) & Layouts.ALL_MASK;
         if (mask == 0) mask = Layouts.ALL_MASK;
-        Theme th = Theme.get(prefs.getInt("theme", 0));
+        Theme th = Theme.get(prefs.getInt("theme", Theme.defaultIndex()));
         if (th != theme) {
             theme = th;
             applyTheme();
@@ -161,6 +166,7 @@ public class KbView extends View {
             requestLayout();
         }
         sound = prefs.getBoolean("sound", true);
+        vibration = prefs.getBoolean("vibration", true);
         int khPref = prefs.getInt("keyH", 42);
         khPref = Math.max(MIN_KEY_H, Math.min(MAX_KEY_H, khPref)); // испорченное значение не ломает клавиатуру
         float kh = khPref * dp;
@@ -173,9 +179,7 @@ public class KbView extends View {
             l = nextEnabled(l);
             prefs.edit().putInt("lang2", l).apply(); // исправленный язык сразу запоминаем
         }
-        if (l != lang) {
-            lang = l;
-        }
+        lang = l;
         rebuild();
     }
 
@@ -207,8 +211,10 @@ public class KbView extends View {
     }
 
     public void setEnterKind(int kind) {
-        enterKind = kind;
-        invalidate();
+        if (kind != enterKind) { // вызывается при каждом показе клавиатуры - перерисовываем только при смене
+            enterKind = kind;
+            invalidate();
+        }
     }
 
     private void switchLang() {
@@ -242,6 +248,10 @@ public class KbView extends View {
         int r0 = digits ? 1 : 0;
         int total = digitsSymOnly ? 4 : 5;
         rtl = !sym && Layouts.RTL[lang]; // символьные ряды общие для всех языков, их не зеркалим
+        // Подпись пробела и её ширина считаются здесь, а не на каждом кадре отрисовки
+        spaceLabel = Layouts.TITLES[lang];
+        txt.setTextSize(keyH * 0.28f);
+        spaceLabelW = txt.measureText(spaceLabel);
         float w = getWidth();
         if (w <= 0 || getHeight() <= 0) {
             invalidate();
@@ -468,7 +478,7 @@ public class KbView extends View {
                         c.drawPath(path, line);
                         break;
                     case ENTER_SEND:
-                        drawFittedLabel(c, getContext().getString(R.string.enter_send), cx, cy, 0.3f);
+                        drawFittedLabel(c, sendLabel, cx, cy, 0.3f);
                         break;
                     default: // перевод строки
                         path.reset();
@@ -488,15 +498,13 @@ public class KbView extends View {
             case PAGE:
                 drawLabel(c, k.text, cx, cy, 0.34f);
                 break;
-            case SPACE: // на пробеле - название текущего языка
-                String t = Layouts.TITLES[lang];
+            case SPACE: // на пробеле - название текущего языка (кэш из rebuild)
                 float size = keyH * 0.28f;
                 txt.setTextSize(size);
                 float avail = rect.width() - 8 * dp;
-                float tw = txt.measureText(t);
-                if (tw > avail) txt.setTextSize(size * avail / tw);
+                if (spaceLabelW > avail && spaceLabelW > 0) txt.setTextSize(size * avail / spaceLabelW);
                 txt.setColor(theme.subtle);
-                c.drawText(t, cx, cy - (txt.ascent() + txt.descent()) / 2, txt);
+                c.drawText(spaceLabel, cx, cy - (txt.ascent() + txt.descent()) / 2, txt);
                 break;
             default:
                 drawLabel(c, k.text, cx, cy, 0.5f);
@@ -554,6 +562,10 @@ public class KbView extends View {
                 if (altShown) {
                     String a = alts.substring(altSel, altSel + 1);
                     hideAlts();
+                    if (shift == 1) { // разовый Shift сбрасываем, как при обычном вводе в fire()
+                        shift = 0;
+                        rebuild();
+                    }
                     if (listener != null) listener.onText(a);
                 } else if (k != null && !longHandled) {
                     fire(k);
@@ -578,7 +590,7 @@ public class KbView extends View {
         longHandled = false;
         pressed = k;
         if (k != null) {
-            performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP);
+            if (vibration) performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP);
             // Системный звук клавиши: берётся из настроек звуков устройства и уважает
             // системный переключатель «звуки касаний».
             if (sound) playSoundEffect(SoundEffectConstants.CLICK);
@@ -622,7 +634,7 @@ public class KbView extends View {
             altRect.set(left, 0, left + w, 0); // для выбора по x нужны только левый край и ширина
             altShown = true;
             showAlts(k, left, w);
-            performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
+            if (vibration) performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
             invalidate();
         }
     }

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Włącz klawiaturę</string>
+    <string name="choose">2. Wybierz klawiaturę</string>
+    <string name="cat_keyboard">Klawiatura</string>
+    <string name="cat_appearance">Wygląd</string>
+    <string name="cat_input">Wprowadzanie</string>
+    <string name="cat_other">Inne</string>
+    <string name="langs">Języki w cyklu przełączania</string>
+    <string name="digits_sym">Rząd cyfr tylko w układzie symboli</string>
+    <string name="key_height">Wysokość klawiszy: %1$d dp</string>
+    <string name="sound">Dźwięk kliknięcia klawiszy</string>
+    <string name="sound_summary">Systemowy dźwięk klawiatury</string>
+    <string name="vibration">Wibracja przy naciśnięciu</string>
+    <string name="vibration_summary">Systemowe sprzężenie haptyczne</string>
+    <string name="reset_langs">Domyślnie: angielski + język systemu</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Wyślij</string>
+    <string name="hide_icon">Ukryj ikonę aplikacji na ekranie głównym</string>
+    <string name="hide_icon_hint">Ustawienia pozostaną dostępne w systemie: Ustawienia → Język i wprowadzanie → LowKeyboard.</string>
+</resources>

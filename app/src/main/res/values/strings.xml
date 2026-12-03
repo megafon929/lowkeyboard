@@ -12,6 +12,8 @@
     <string name="key_height">Key height: %1$d dp</string>
     <string name="sound">Key click sound</string>
     <string name="sound_summary">System keyboard sound</string>
+    <string name="vibration">Key press vibration</string>
+    <string name="vibration_summary">System haptic feedback</string>
     <string name="reset_langs">Default: English + system language</string>
     <string name="subtype">English</string>
     <string name="enter_send">Send</string>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Zapnout klávesnici</string>
+    <string name="choose">2. Vybrat klávesnici</string>
+    <string name="cat_keyboard">Klávesnice</string>
+    <string name="cat_appearance">Vzhled</string>
+    <string name="cat_input">Zadávání</string>
+    <string name="cat_other">Jiné</string>
+    <string name="langs">Jazyky v cyklu přepínání</string>
+    <string name="digits_sym">Řada číslic pouze v rozložení symbolů</string>
+    <string name="key_height">Výška kláves: %1$d dp</string>
+    <string name="sound">Zvuk stisku kláves</string>
+    <string name="sound_summary">Systémový zvuk klávesnice</string>
+    <string name="vibration">Vibrace při stisku</string>
+    <string name="vibration_summary">Systémová haptická odezva</string>
+    <string name="reset_langs">Výchozí: angličtina + jazyk systému</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Odeslat</string>
+    <string name="hide_icon">Skrýt ikonu aplikace z domovské obrazovky</string>
+    <string name="hide_icon_hint">Nastavení zůstanou dostupná v systému: Nastavení → Jazyk a zadávání → LowKeyboard.</string>
+</resources>

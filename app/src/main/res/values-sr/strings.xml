@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Укључи клавијатуру</string>
+    <string name="choose">2. Изабери клавијатуру</string>
+    <string name="cat_keyboard">Клавијатура</string>
+    <string name="cat_appearance">Изглед</string>
+    <string name="cat_input">Унос</string>
+    <string name="cat_other">Остало</string>
+    <string name="langs">Језици у циклусу пребацивања</string>
+    <string name="digits_sym">Ред са бројевима само на распореду симбола</string>
+    <string name="key_height">Висина тастера: %1$d dp</string>
+    <string name="sound">Звук при притиску</string>
+    <string name="sound_summary">Системски звук клавијатуре</string>
+    <string name="vibration">Вибрација при притиску</string>
+    <string name="vibration_summary">Системска тактилна повратна информација</string>
+    <string name="reset_langs">Подразумевано: енглески + језик система</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Пошаљи</string>
+    <string name="hide_icon">Сакриј икону апликације са почетног екрана</string>
+    <string name="hide_icon_hint">Подешавања остају доступна у систему: Подешавања → Језик и унос → LowKeyboard.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. הפעלת המקלדת</string>
+    <string name="choose">2. בחירת מקלדת</string>
+    <string name="cat_keyboard">מקלדת</string>
+    <string name="cat_appearance">מראה</string>
+    <string name="cat_input">קלט</string>
+    <string name="cat_other">אחר</string>
+    <string name="langs">שפות במחזור המעבר</string>
+    <string name="digits_sym">שורת ספרות רק בפריסת הסמלים</string>
+    <string name="key_height">גובה מקשים: %1$d dp</string>
+    <string name="sound">צליל לחיצת מקש</string>
+    <string name="sound_summary">צליל מקלדת מערכת</string>
+    <string name="vibration">רטט בלחיצה</string>
+    <string name="vibration_summary">משוב הפטי מערכת</string>
+    <string name="reset_langs">ברירת מחדל: אנגלית + שפת המערכת</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">שליחה</string>
+    <string name="hide_icon">הסתרת סמל האפליקציה ממסך הבית</string>
+    <string name="hide_icon_hint">ההגדרות נשארות זמינות במערכת: הגדרות ← שפה וקלט ← LowKeyboard.</string>
+</resources>

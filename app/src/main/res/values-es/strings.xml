@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Activar el teclado</string>
+    <string name="choose">2. Seleccionar el teclado</string>
+    <string name="cat_keyboard">Teclado</string>
+    <string name="cat_appearance">Apariencia</string>
+    <string name="cat_input">Entrada</string>
+    <string name="cat_other">Otros</string>
+    <string name="langs">Idiomas en el ciclo de cambio</string>
+    <string name="digits_sym">Fila de números solo en la distribución de símbolos</string>
+    <string name="key_height">Altura de las teclas: %1$d dp</string>
+    <string name="sound">Sonido al pulsar teclas</string>
+    <string name="sound_summary">Sonido del teclado del sistema</string>
+    <string name="vibration">Vibración al pulsar</string>
+    <string name="vibration_summary">Respuesta háptica del sistema</string>
+    <string name="reset_langs">Predeterminado: inglés + idioma del sistema</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Enviar</string>
+    <string name="hide_icon">Ocultar el icono de la aplicación de la pantalla de inicio</string>
+    <string name="hide_icon_hint">Los ajustes siguen disponibles en el sistema: Ajustes → Idioma y entrada → LowKeyboard.</string>
+</resources>

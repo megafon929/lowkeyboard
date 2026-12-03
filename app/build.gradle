@@ -8,10 +8,11 @@ android {
         applicationId 'com.m929.lowkeyboard'
         minSdk 15
         targetSdk 25
-        versionCode 2
-        versionName '1.1'
-        // Оставляем только нужные языковые ресурсы
-        resConfigs 'en', 'ru'
+        versionCode 3
+        versionName '1.2'
+        // Языковые ресурсы для всех раскладок клавиатуры
+        resConfigs 'en', 'ru', 'uk', 'be', 'bg', 'sr', 'el', 'de', 'fr', 'es', 'pt', 'it',
+                'pl', 'cs', 'tr', 'sv', 'no', 'ro', 'hu', 'id', 'vi', 'ar', 'he', 'fa'
     }
 
     compileOptions {

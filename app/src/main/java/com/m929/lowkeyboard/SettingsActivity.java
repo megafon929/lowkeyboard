@@ -84,7 +84,7 @@ public class SettingsActivity extends PreferenceActivity {
     /** Темы: чекбоксы, включённой может быть только одна. */
     private void buildThemes() {
         PreferenceCategory cat = (PreferenceCategory) findPreference("cat_theme");
-        int cur = prefs.getInt("theme", 0);
+        int cur = prefs.getInt("theme", Theme.defaultIndex());
         if (cur < 0 || cur >= Theme.COUNT) cur = 0;
         for (int i = 0; i < Theme.COUNT; i++) {
             final int idx = i;
@@ -121,7 +121,7 @@ public class SettingsActivity extends PreferenceActivity {
             final int idx = i;
             CheckBoxPreference cb = new CheckBoxPreference(this);
             cb.setTitle(Layouts.TITLES[i]);
-            cb.setOrder(i);              // языки идут до кнопки сброса (у неё порядок по умолчанию)
+            cb.setOrder(i);              // порядок языков; кнопка сброса закреплена выше (order -1)
             cb.setPersistent(false);     // храним не отдельные флаги, а битовую маску "mask2"
             cb.setChecked((mask & (1 << i)) != 0);
             cb.setOnPreferenceChangeListener(new Preference.OnPreferenceChangeListener() {

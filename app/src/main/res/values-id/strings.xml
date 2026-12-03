@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Aktifkan keyboard</string>
+    <string name="choose">2. Pilih keyboard</string>
+    <string name="cat_keyboard">Keyboard</string>
+    <string name="cat_appearance">Tampilan</string>
+    <string name="cat_input">Input</string>
+    <string name="cat_other">Lainnya</string>
+    <string name="langs">Bahasa dalam siklus pergantian</string>
+    <string name="digits_sym">Baris angka hanya pada tata letak simbol</string>
+    <string name="key_height">Tinggi tombol: %1$d dp</string>
+    <string name="sound">Suara ketukan tombol</string>
+    <string name="sound_summary">Suara keyboard sistem</string>
+    <string name="vibration">Getaran saat tombol ditekan</string>
+    <string name="vibration_summary">Umpan balik haptic sistem</string>
+    <string name="reset_langs">Default: Inggris + bahasa sistem</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Kirim</string>
+    <string name="hide_icon">Sembunyikan ikon aplikasi dari layar utama</string>
+    <string name="hide_icon_hint">Pengaturan tetap tersedia di sistem: Pengaturan → Bahasa &amp; masukan → LowKeyboard.</string>
+</resources>

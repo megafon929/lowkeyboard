@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Уключыць клавіятуру</string>
+    <string name="choose">2. Выбраць клавіятуру</string>
+    <string name="cat_keyboard">Клавіятура</string>
+    <string name="cat_appearance">Афармленне</string>
+    <string name="cat_input">Увод</string>
+    <string name="cat_other">Іншае</string>
+    <string name="langs">Мовы ў цыкле пераключэння</string>
+    <string name="digits_sym">Лічбавы рад толькі на сімвольнай раскладцы</string>
+    <string name="key_height">Вышыня клавіш: %1$d dp</string>
+    <string name="sound">Гук націску</string>
+    <string name="sound_summary">Сістэмны гук клавіятуры</string>
+    <string name="vibration">Вібрацыя пры націску</string>
+    <string name="vibration_summary">Сістэмны тактыльны водгук</string>
+    <string name="reset_langs">Па змаўчанні: англійская + мова сістэмы</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Адправіць</string>
+    <string name="hide_icon">Схаваць значок праграмы з працоўнага стала</string>
+    <string name="hide_icon_hint">Налады застануцца даступнымі ў сістэме: Налады → Мова і ўвод → LowKeyboard.</string>
+</resources>

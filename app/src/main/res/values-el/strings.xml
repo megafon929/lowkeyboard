@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Ενεργοποίηση πληκτρολογίου</string>
+    <string name="choose">2. Επιλογή πληκτρολογίου</string>
+    <string name="cat_keyboard">Πληκτρολόγιο</string>
+    <string name="cat_appearance">Εμφάνιση</string>
+    <string name="cat_input">Εισαγωγή</string>
+    <string name="cat_other">Άλλα</string>
+    <string name="langs">Γλώσσες στον κύκλο εναλλαγής</string>
+    <string name="digits_sym">Σειρά αριθμών μόνο στη διάταξη συμβόλων</string>
+    <string name="key_height">Ύψος πλήκτρων: %1$d dp</string>
+    <string name="sound">Ήχος πλήκτρων</string>
+    <string name="sound_summary">Συστημικός ήχος πληκτρολογίου</string>
+    <string name="vibration">Δόνηση κατά το πάτημα</string>
+    <string name="vibration_summary">Συστημική απτική ανάδραση</string>
+    <string name="reset_langs">Προεπιλογή: αγγλικά + γλώσσα συστήματος</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Αποστολή</string>
+    <string name="hide_icon">Απόκρυψη εικονιδίου εφαρμογής από την αρχική οθόνη</string>
+    <string name="hide_icon_hint">Οι ρυθμίσεις παραμένουν διαθέσιμες στο σύστημα: Ρυθμίσεις → Γλώσσα και εισαγωγή → LowKeyboard.</string>
+</resources>

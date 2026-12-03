@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Tastatur aktivieren</string>
+    <string name="choose">2. Tastatur auswählen</string>
+    <string name="cat_keyboard">Tastatur</string>
+    <string name="cat_appearance">Darstellung</string>
+    <string name="cat_input">Eingabe</string>
+    <string name="cat_other">Sonstiges</string>
+    <string name="langs">Sprachen im Umschaltzyklus</string>
+    <string name="digits_sym">Zahlenreihe nur in der Symbolbelegung</string>
+    <string name="key_height">Tastenhöhe: %1$d dp</string>
+    <string name="sound">Tastenklickton</string>
+    <string name="sound_summary">Systemtastaturton</string>
+    <string name="vibration">Vibration beim Tastendruck</string>
+    <string name="vibration_summary">Systemhaptik</string>
+    <string name="reset_langs">Standard: Englisch + Systemsprache</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Senden</string>
+    <string name="hide_icon">App-Symbol vom Startbildschirm ausblenden</string>
+    <string name="hide_icon_hint">Die Einstellungen bleiben im System verfügbar: Einstellungen → Sprache &amp; Eingabe → LowKeyboard.</string>
+</resources>

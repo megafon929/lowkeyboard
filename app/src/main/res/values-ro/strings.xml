@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Activează tastatura</string>
+    <string name="choose">2. Selectează tastatura</string>
+    <string name="cat_keyboard">Tastatură</string>
+    <string name="cat_appearance">Aspect</string>
+    <string name="cat_input">Introducere</string>
+    <string name="cat_other">Altele</string>
+    <string name="langs">Limbi în ciclul de comutare</string>
+    <string name="digits_sym">Rândul de cifre doar în aspectul simbolurilor</string>
+    <string name="key_height">Înălțimea tastelor: %1$d dp</string>
+    <string name="sound">Sunet la apăsarea tastelor</string>
+    <string name="sound_summary">Sunetul tastaturii de sistem</string>
+    <string name="vibration">Vibrație la apăsare</string>
+    <string name="vibration_summary">Feedback haptic de sistem</string>
+    <string name="reset_langs">Implicit: engleză + limba sistemului</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Trimite</string>
+    <string name="hide_icon">Ascunde pictograma aplicației de pe ecranul principal</string>
+    <string name="hide_icon_hint">Setările rămân disponibile în sistem: Setări → Limbă și introducere → LowKeyboard.</string>
+</resources>

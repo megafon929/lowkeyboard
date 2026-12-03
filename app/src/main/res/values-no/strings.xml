@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Aktiver tastaturet</string>
+    <string name="choose">2. Velg tastatur</string>
+    <string name="cat_keyboard">Tastatur</string>
+    <string name="cat_appearance">Utseende</string>
+    <string name="cat_input">Inndata</string>
+    <string name="cat_other">Annet</string>
+    <string name="langs">Språk i byttesyklusen</string>
+    <string name="digits_sym">Tallrad bare i symboloppsettet</string>
+    <string name="key_height">Tasthøyde: %1$d dp</string>
+    <string name="sound">Tastetrykklyd</string>
+    <string name="sound_summary">Systemets tastaturlyd</string>
+    <string name="vibration">Vibrasjon ved trykk</string>
+    <string name="vibration_summary">Systemets haptiske tilbakemelding</string>
+    <string name="reset_langs">Standard: engelsk + systemspråk</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Send</string>
+    <string name="hide_icon">Skjul appikonet på startskjermen</string>
+    <string name="hide_icon_hint">Innstillingene er fortsatt tilgjengelige i systemet: Innstillinger → Språk og inndata → LowKeyboard.</string>
+</resources>

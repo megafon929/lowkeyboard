@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LowKeyboard</string>
+    <string name="enable">1. Включване на клавиатурата</string>
+    <string name="choose">2. Избор на клавиатура</string>
+    <string name="cat_keyboard">Клавиатура</string>
+    <string name="cat_appearance">Външен вид</string>
+    <string name="cat_input">Въвеждане</string>
+    <string name="cat_other">Други</string>
+    <string name="langs">Езици в цикъла на превключване</string>
+    <string name="digits_sym">Цифров ред само в символната подредба</string>
+    <string name="key_height">Височина на клавишите: %1$d dp</string>
+    <string name="sound">Звук при натискане</string>
+    <string name="sound_summary">Системен звук на клавиатурата</string>
+    <string name="vibration">Вибрация при натискане</string>
+    <string name="vibration_summary">Системна тактилна обратна връзка</string>
+    <string name="reset_langs">По подразбиране: английски + език на системата</string>
+    <string name="subtype">English</string>
+    <string name="enter_send">Изпрати</string>
+    <string name="hide_icon">Скриване на иконата на приложението от началния екран</string>
+    <string name="hide_icon_hint">Настройките остават достъпни в системата: Настройки → Език и въвеждане → LowKeyboard.</string>
+</resources>
